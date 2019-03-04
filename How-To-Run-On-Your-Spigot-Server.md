@@ -1,5 +1,3 @@
-# How To Run On Your Spigot Server
-
 There are four things involved in getting the OW ecosystem running on your MC network.  
 All can be found at the links in their appropriate sections below.
 
